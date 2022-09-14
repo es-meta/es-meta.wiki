@@ -1,5 +1,5 @@
-## ECMA-262 (https://github.com/tc39/ecma262)
-
+## ECMA-262
+GitHub repo: https://github.com/tc39/ecma262
 ### Open
 - https://github.com/tc39/ecma262/pull/2815
 - https://github.com/tc39/ecma262/pull/2814
@@ -37,7 +37,9 @@
 - https://github.com/tc39/ecma262/pull/1915
 - https://github.com/tc39/ecma262/pull/1660
 
-## Test262 (https://github.com/tc39/test262)
+## Test262
+
+GitHub repo: https://github.com/tc39/test262
 
 ### Open
 
