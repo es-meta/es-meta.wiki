@@ -1,6 +1,9 @@
-## ECMA-262
+> 1. * ## ECMA-262
 GitHub repo: https://github.com/tc39/ecma262
-### Open
+
+### Pull Requests
+
+#### Open
 - https://github.com/tc39/ecma262/pull/2815
 - https://github.com/tc39/ecma262/pull/2814
 - https://github.com/tc39/ecma262/pull/2380
@@ -8,10 +11,10 @@ GitHub repo: https://github.com/tc39/ecma262
 - https://github.com/tc39/ecma262/pull/2372
 - https://github.com/tc39/ecma262/pull/1967
 
-### Approved
+#### Approved
 - https://github.com/tc39/ecma262/pull/2861
 
-### Merged
+#### Merged
 
 - https://github.com/tc39/ecma262/pull/2863
 - https://github.com/tc39/ecma262/pull/2834
@@ -37,13 +40,64 @@ GitHub repo: https://github.com/tc39/ecma262
 - https://github.com/tc39/ecma262/pull/1915
 - https://github.com/tc39/ecma262/pull/1660
 
+### Issues
+
+#### Open
+
+#### Closed
+
 ## Test262
 
 GitHub repo: https://github.com/tc39/test262
 
-### Open
+### Pull requests
 
-### Approved
+#### Open
 
-### Merged
+#### Approved
+
+#### Merged
 - https://github.com/tc39/test262/pull/2582
+
+### Issues
+
+#### Open
+
+#### Closed
+
+## Babel
+
+GitHub repo: ...
+
+### Pull requests
+
+#### Open
+
+#### Approved
+
+#### Merged
+
+### Issues
+
+#### Open
+
+#### Closed
+
+## GraalJS
+
+GitHub repo: ...
+
+### Pull requests
+
+#### Open
+
+#### Approved
+
+#### Merged
+
+### Issues
+
+#### Open
+
+#### Closed
+
