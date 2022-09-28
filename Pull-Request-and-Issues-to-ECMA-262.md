@@ -1,5 +1,3 @@
-# Pull Requests and Issues to ECMA 262
-
 GitHub repo: https://github.com/tc39/ecma262
 
 ### Pull Requests
