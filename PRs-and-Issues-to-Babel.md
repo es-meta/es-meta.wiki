@@ -2,15 +2,15 @@ GitHub repo: https://github.com/babel/babel
 
 ## Pull requests
 
-### Open
+#### Open
 
-### Approved
+#### Approved
 
-### Merged
+#### Merged
 
 ## Issues
 
-### Open
+#### Open
 
-### Confirmed
-https://github.com/babel/babel/issues/14978
+#### Confirmed
+* https://github.com/babel/babel/issues/14978
