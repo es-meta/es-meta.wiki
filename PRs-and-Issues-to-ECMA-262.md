@@ -43,4 +43,4 @@ GitHub repo: https://github.com/tc39/ecma262
 
 #### Open
 
-#### Closed
+#### Approved
