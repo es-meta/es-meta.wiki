@@ -1,6 +1,6 @@
 GitHub repo: https://github.com/tc39/ecma262
 
-### Pull Requests
+## Pull Requests
 
 #### Open
 - https://github.com/tc39/ecma262/pull/2815
@@ -39,8 +39,8 @@ GitHub repo: https://github.com/tc39/ecma262
 - https://github.com/tc39/ecma262/pull/1915
 - https://github.com/tc39/ecma262/pull/1660
 
-### Issues
+## Issues
 
 #### Open
 
-#### Approved
+#### Comfirmed
