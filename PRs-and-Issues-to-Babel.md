@@ -1,4 +1,4 @@
-GitHub repo: ...
+GitHub repo: https://github.com/babel/babel
 
 ### Pull requests
 
@@ -12,4 +12,5 @@ GitHub repo: ...
 
 #### Open
 
-#### Closed
+#### Confirmed
+https://github.com/babel/babel/issues/14978
