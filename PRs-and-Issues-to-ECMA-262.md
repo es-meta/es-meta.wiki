@@ -3,6 +3,7 @@ GitHub repo: https://github.com/tc39/ecma262
 ## Pull Requests
 
 #### Open
+- https://github.com/tc39/ecma262/pull/2923
 - https://github.com/tc39/ecma262/pull/2815
 - https://github.com/tc39/ecma262/pull/2814
 - https://github.com/tc39/ecma262/pull/2380
