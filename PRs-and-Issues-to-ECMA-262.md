@@ -12,11 +12,11 @@ GitHub repo: https://github.com/tc39/ecma262
 - https://github.com/tc39/ecma262/pull/1967
 
 #### Approved
-- https://github.com/tc39/ecma262/pull/2925
 - https://github.com/tc39/ecma262/pull/2924
 
 #### Merged
 
+- https://github.com/tc39/ecma262/pull/2925
 - https://github.com/tc39/ecma262/pull/2863
 - https://github.com/tc39/ecma262/pull/2861
 - https://github.com/tc39/ecma262/pull/2834
