@@ -8,7 +8,7 @@
    * [`./src/main/scala/esmeta/package.scala`](https://github.com/es-meta/esmeta/blob/main/src/main/scala/esmeta/package.scala)
 1. Add version tag `vX.X.X`:
    ```bash
-   ESMETA_VERSION="vX.X.X"\\
+   ESMETA_VERSION="vX.X.X"
    git tag $ESMETA_VERSION
    git push --tag origin $ESMETA_VERSION
    ```
