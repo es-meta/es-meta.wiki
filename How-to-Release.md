@@ -26,3 +26,4 @@
    >     13	Jihyeok Park (jhnaldo)
    >      3	Doehyun Baek (doehyunbaek)
    > ```
+1. Copy and paste the content in the [`README.md`](https://github.com/es-meta/esmeta/blob/main/README.md) file into the [`index.md`](https://github.com/es-meta/es-meta.github.io/blob/main/index.md) file in the [`es-meta/es-meta.github.io`](https://github.com/es-meta/es-meta.github.io) repository to update the [website](https://es-meta.github.io/).
