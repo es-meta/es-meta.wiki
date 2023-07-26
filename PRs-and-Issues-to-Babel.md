@@ -12,6 +12,6 @@ GitHub repo: https://github.com/babel/babel
 
 #### Open
 
-1. https://github.com/babel/babel/issues/14978
-
 #### Approved
+
+1. https://github.com/babel/babel/issues/14978
