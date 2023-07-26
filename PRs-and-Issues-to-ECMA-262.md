@@ -45,13 +45,3 @@ GitHub repo: https://github.com/tc39/ecma262
 1. https://github.com/tc39/ecma262/pull/1915
 1. https://github.com/tc39/ecma262/pull/1660
 </details>
-
-## Issues
-
-<details><summary>Open (0)</summary>
-
-</details>
-
-<details><summary>Approved (0)</summary>
-
-</details>
