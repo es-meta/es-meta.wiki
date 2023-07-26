@@ -7,7 +7,8 @@ GitHub repo: https://github.com/tc39/test262
 #### Approved
 
 #### Merged
-- https://github.com/tc39/test262/pull/2582
+
+1. https://github.com/tc39/test262/pull/2582
 
 ## Issues
 
