@@ -6,7 +6,7 @@ GitHub repo: https://github.com/oracle/graaljs
 
 </details>
 
-<details><summary>Approved (4)</summary>
+<details><summary>Confirmed (4)</summary>
 
 1. https://github.com/oracle/graaljs/issues/655
 1. https://github.com/oracle/graaljs/issues/654
