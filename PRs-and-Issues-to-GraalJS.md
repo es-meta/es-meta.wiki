@@ -1,20 +1,15 @@
 GitHub repo: https://github.com/oracle/graaljs
 
-## Pull requests
-
-#### Open
-
-#### Approved
-
-#### Merged
-
 ## Issues
 
-#### Open
+<details><summary>Open (0)</summary>
 
-#### Approved
+</details>
+
+<details><summary>Approved (1)</summary>
 
 1. https://github.com/oracle/graaljs/issues/655
 1. https://github.com/oracle/graaljs/issues/654
 1. https://github.com/oracle/graaljs/issues/653
 1. https://github.com/oracle/graaljs/issues/647
+</details>
