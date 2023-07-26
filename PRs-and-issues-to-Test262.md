@@ -14,4 +14,4 @@ GitHub repo: https://github.com/tc39/test262
 
 #### Open
 
-#### Closed
+#### Approved
