@@ -5,8 +5,13 @@
 - [Test262](./Pull-Requests-(PRs)-to-Test262)
 - Engines
   - [GraalJS](./Issues-to-GraalJS)
+  - [JSC](./Issues-to-JSC)
+  - [Spider Monkey](./Issues-to-Spider-Monkey)
+  - [V8](./Issues-to-V8)
 - Transpilers
   - [Babel](./Issues-to-Babel)
+  - [SWC](./Issues-to-SWC)
+  - [Terser](./Issues-to-Terser)
 
 
 ## Maintenance
