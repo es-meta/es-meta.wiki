@@ -1,8 +1,8 @@
 ## Pull Requests and Issues
-- [ECMA-262](./PRs-and-Issues-to-ECMA-262)
-- [Test262](./PRs-and-issues-to-Test262)
-- [Babel](./PRs-and-Issues-to-Babel)
-- [GraalJS](./PRs-and-Issues-to-GraalJS)
+- [ECMA-262](./Pull-Requests-(PRs)-to-ECMA%E2%80%90262))
+- [Test262](./Pull-Requests-(PRs)-to-Test262)
+- [Babel](./Issues-to-Babel)
+- [GraalJS](./Issues-to-GraalJS)
 
 ## Maintenance
 
