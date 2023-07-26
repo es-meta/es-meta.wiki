@@ -6,7 +6,7 @@ GitHub repo: https://github.com/babel/babel
 
 </details>
 
-<details><summary>Approved (1)</summary>
+<details><summary>Confirmed (1)</summary>
 
 1. https://github.com/babel/babel/issues/14978
 </details>
