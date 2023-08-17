@@ -16,6 +16,7 @@ GitHub repo: https://github.com/tc39/ecma262
 
 <details><summary>Merged (27)</summary>
 
+1. https://github.com/tc39/ecma262/pull/3138
 1. https://github.com/tc39/ecma262/pull/2994
 1. https://github.com/tc39/ecma262/pull/2923
 1. https://github.com/tc39/ecma262/pull/2925
