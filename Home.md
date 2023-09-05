@@ -16,3 +16,4 @@
 
 ## Maintenance
 - [How to Release](https://github.com/es-meta/esmeta/wiki/How-to-Release)
+- [How to Update Unicode Version](https://github.com/es-meta/esmeta/wiki/How-to-Update-Unicode-Version)
