@@ -1,3 +1,6 @@
+> [!WARNING]
+> Please check whether the `test262-test` passed all tests before release.
+
 1. Rebase the `dev` branch into the `main` branch.
 1. Check that all the CI tests are passed through GitHub Actions.
 1. Merge the `main` branch with the `dev` branch.
@@ -27,4 +30,15 @@
    >      3	Doehyun Baek (doehyunbaek)
    > ```
 1. Copy and paste the content in the [`README.md`](https://github.com/es-meta/esmeta/blob/main/README.md) file into the [`index.md`](https://github.com/es-meta/es-meta.github.io/blob/main/index.md) file in the [`es-meta/es-meta.github.io`](https://github.com/es-meta/es-meta.github.io) repository to update the [website](https://es-meta.github.io/).
-1. Update the [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file in the [`ecma262`](https://github.com/tc39/ecma262) repository and create a pull request (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219))
+
+## Update CI in [`ecma262`](https://github.com/tc39/ecma262)
+
+1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262].
+1. Pull and check out to the `main` branch.
+1. Update the [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
+1. Run the following command to update the [`esmeta-ignore.json`](https://github.com/tc39/ecma262/blob/main/esmeta-ignore.json) file:
+   ```bash
+   esmeta tycheck -tycheck:log -tycheck:ignore=esmeta-ignore.json -tycheck:update-ignore
+   ```
+1. Create and push the commit.
+1. Create pull request (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
