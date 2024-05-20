@@ -33,7 +33,7 @@
 
 ## Update CI in [`ecma262`](https://github.com/tc39/ecma262)
 
-1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262].
+1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262).
 1. Pull and check out to the `main` branch.
 1. Update the [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
 1. Run the following command to update the [`esmeta-ignore.json`](https://github.com/tc39/ecma262/blob/main/esmeta-ignore.json) file:
