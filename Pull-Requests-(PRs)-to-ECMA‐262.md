@@ -2,24 +2,27 @@ GitHub repo: https://github.com/tc39/ecma262
 
 ## Pull Requests
 
-<details><summary>Open (11)</summary>
+<details><summary>Open (10)</summary>
 
-1. https://github.com/tc39/ecma262/pull/3165
-1. https://github.com/tc39/ecma262/pull/3164
-1. https://github.com/tc39/ecma262/pull/3162
-1. https://github.com/tc39/ecma262/pull/3148
+1. https://github.com/tc39/ecma262/pull/3379
+1. https://github.com/tc39/ecma262/pull/3378
+1. https://github.com/tc39/ecma262/pull/3377
+1. https://github.com/tc39/ecma262/pull/3376
+1. https://github.com/tc39/ecma262/pull/2924
 1. https://github.com/tc39/ecma262/pull/2815
-1. https://github.com/tc39/ecma262/pull/2814
 1. https://github.com/tc39/ecma262/pull/2380
 1. https://github.com/tc39/ecma262/pull/2379
 1. https://github.com/tc39/ecma262/pull/2372
 1. https://github.com/tc39/ecma262/pull/1967
-1. https://github.com/tc39/ecma262/pull/2924
 </details>
 
-<details><summary>Merged (30)</summary>
+<details><summary>Merged (35)</summary>
 
+1. https://github.com/tc39/ecma262/pull/3165
+1. https://github.com/tc39/ecma262/pull/3164
+1. https://github.com/tc39/ecma262/pull/3162
 1. https://github.com/tc39/ecma262/pull/3151
+1. https://github.com/tc39/ecma262/pull/3148
 1. https://github.com/tc39/ecma262/pull/3138
 1. https://github.com/tc39/ecma262/pull/3131
 1. https://github.com/tc39/ecma262/pull/2994
@@ -28,6 +31,7 @@ GitHub repo: https://github.com/tc39/ecma262
 1. https://github.com/tc39/ecma262/pull/2863
 1. https://github.com/tc39/ecma262/pull/2861
 1. https://github.com/tc39/ecma262/pull/2834
+1. https://github.com/tc39/ecma262/pull/2814
 1. https://github.com/tc39/ecma262/pull/2790
 1. https://github.com/tc39/ecma262/pull/2788
 1. https://github.com/tc39/ecma262/pull/2700
