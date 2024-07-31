@@ -2,7 +2,7 @@ GitHub repo: https://github.com/tc39/ecma262
 
 ## Pull Requests
 
-<details><summary>Open (10)</summary>
+<details><summary>Open (12)</summary>
 
 1. https://github.com/tc39/ecma262/pull/3383
 1. https://github.com/tc39/ecma262/pull/3380
