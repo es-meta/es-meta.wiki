@@ -4,6 +4,8 @@ GitHub repo: https://github.com/tc39/ecma262
 
 <details><summary>Open (10)</summary>
 
+1. https://github.com/tc39/ecma262/pull/3383
+1. https://github.com/tc39/ecma262/pull/3380
 1. https://github.com/tc39/ecma262/pull/3379
 1. https://github.com/tc39/ecma262/pull/3378
 1. https://github.com/tc39/ecma262/pull/3377
