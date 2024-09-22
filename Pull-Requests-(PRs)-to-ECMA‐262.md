@@ -28,6 +28,7 @@ GitHub repo: https://github.com/tc39/ecma262
 1. https://github.com/tc39/ecma262/pull/3138
 1. https://github.com/tc39/ecma262/pull/3131
 1. https://github.com/tc39/ecma262/pull/2994
+1. https://github.com/tc39/ecma262/pull/2971
 1. https://github.com/tc39/ecma262/pull/2923
 1. https://github.com/tc39/ecma262/pull/2925
 1. https://github.com/tc39/ecma262/pull/2863
