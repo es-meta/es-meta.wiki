@@ -8,7 +8,7 @@
    ```
 1. Run the following command to generate test262-test data:
    ```bash
-   esmeta test262-test -test262-test:progress -test262-test:log -test262-test:concurrent=0 -test262-test:total-coverage
+   esmeta test262-test -test262-test:progress -test262-test:log -test262-test:concurrent=0 -test262-test:all-tests
    ```
 1. Run the following command to generate resources for [`ecma-visualizer`](https://github.com/ku-plrg/ecma-visualizer):
    ```bash
