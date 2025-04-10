@@ -17,4 +17,4 @@
 ## Maintenance
 - [How to Release](https://github.com/es-meta/esmeta/wiki/How-to-Release)
 - [How to Update Unicode Version](https://github.com/es-meta/esmeta/wiki/How-to-Update-Unicode-Version)
-- [How to Update Double Debugger and Visualizer](https://github.com/es-meta/esmeta/wiki/How-to-Update-Double-Debugger-and-Visualizer)
+- [How to Update Standalone Debugger and Visualizer](https://github.com/es-meta/esmeta/wiki/How-to-Update-Standalone-Debugger-and-Visualizer)
