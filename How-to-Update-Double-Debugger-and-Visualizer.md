@@ -40,7 +40,7 @@
    ]
    ```
 
-1. Set the environment variable `VITE_ENABLED_SPEC_URL` under `.env` with all the URLs seperated by a pipe(|).
+1. Set the environment variable `VITE_ENABLED_SPEC_URL` of `.env` with all the URLs separated by a pipe(|).
    ```.env
-   VITE_ENABLED_SPEC_URL = "https://A.example.com"|"https://B.example.com"
+   VITE_ENABLED_SPEC_URL = "https://A.example.com|https://B.example.com"
    ```
