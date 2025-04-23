@@ -1,4 +1,5 @@
 ## Update Standalone Debugger
+![Screenshot 2025-04-23 at 23-28-21 ECMAScript Debugger](https://github.com/user-attachments/assets/6c5f29a3-6d8a-458d-a4ed-478bb00666d7)
 
 The ESMeta Standalone Debugger is a pre-bundled, ready-to-use version of the ESMeta Debugger, including both the ESMeta Debugger Backend and the ESMeta Debugger Client in a single package. This allows end-users to run the debugger with zero setup. There’s no need to separately serve the debugger backend by running `esmeta web` locally.
 
