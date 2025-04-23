@@ -143,6 +143,9 @@ Goto [es-meta.github.io respository](https://github.com/es-meta/es-meta.github.i
 
 ## Update Visualizer
 
+<img width="1512" alt="visualizer-release" src="https://github.com/user-attachments/assets/733403f5-03cc-4465-a773-e57d46d35180" />
+
+
 ### Update data
 
 1. Run the following command to generate fuzz data:
