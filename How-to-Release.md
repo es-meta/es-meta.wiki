@@ -33,12 +33,22 @@
 
 ## Update CI in [`ecma262`](https://github.com/tc39/ecma262)
 
-1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262).
-1. Pull and check out to the `main` branch.
-1. Update the [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
+1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262) and fork it.
+1. Pull and check out to the `main` branch of the forked repository.
+1. Create a new branch.
+1. Update the ESMeta version in [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
 1. Run the following command to update the [`esmeta-ignore.json`](https://github.com/tc39/ecma262/blob/main/esmeta-ignore.json) file:
    ```bash
    esmeta tycheck -tycheck:log -tycheck:ignore=esmeta-ignore.json -tycheck:update-ignore
    ```
-1. Create and push the commit.
-1. Create pull request (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
+1. Create a commit to the branch and push to the origin of the forked repository.
+1. Create pull request (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)) with the new branch in the forked repository.
+
+## Update CI in [`test262`](https://github.com/tc39/test262)
+
+1. Enter the cloned repository of [`test262`](https://github.com/tc39/test262) and fork it.
+1. Pull and check out to the `main` branch of the forked repository.
+1. Create a new branch.
+1. Update the ESMeta version in [`.github/workflows/esmeta-test262.yml`](https://github.com/tc39/test262/blob/main/.github/workflows/esmeta-test262.yml) file (e.g., [#4538](https://github.com/tc39/test262/pull/4538)).
+1. Create a commit to the branch and push to the origin of the forked repository.
+1. Create pull request (e.g., [#4538](https://github.com/tc39/test262/pull/4538)) with the new branch in the forked repository.
