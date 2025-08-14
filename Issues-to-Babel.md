@@ -2,11 +2,9 @@ GitHub repo: https://github.com/babel/babel
 
 ## Issues
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Confirmed (32)</summary>
+### Confirmed
 
 1. https://github.com/babel/babel/issues/15186
 1. https://github.com/babel/babel/issues/15178
@@ -40,5 +38,3 @@ GitHub repo: https://github.com/babel/babel
 1. https://github.com/babel/babel/issues/14982
 1. https://github.com/babel/babel/issues/14981
 1. https://github.com/babel/babel/issues/14978
-
-</details>
