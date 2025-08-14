@@ -2,11 +2,9 @@ GitHub repo: https://github.com/mbbill/JSC.js
 
 ## Issues
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Confirmed (21)</summary>
+### Confirmed
 
 1. https://bugs.webkit.org/show_bug.cgi?id=247424
 1. https://bugs.webkit.org/show_bug.cgi?id=247426
@@ -29,6 +27,3 @@ GitHub repo: https://github.com/mbbill/JSC.js
 1. https://bugs.webkit.org/show_bug.cgi?id=247788
 1. https://bugs.webkit.org/show_bug.cgi?id=247787
 1. https://bugs.webkit.org/show_bug.cgi?id=247789
-
-
-</details>
