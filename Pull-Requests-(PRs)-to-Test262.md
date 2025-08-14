@@ -2,11 +2,8 @@ GitHub repo: https://github.com/tc39/test262
 
 ## Pull Requests
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Merged (1)</summary>
+### Merged
 
 1. https://github.com/tc39/test262/pull/2582
-</details>
