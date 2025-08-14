@@ -2,11 +2,9 @@ GitHub repo: https://github.com/swc-project/swc
 
 ## Issues
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Confirmed (32)</summary>
+### Confirmed
 
 1. https://github.com/swc-project/swc/issues/6397
 1. https://github.com/swc-project/swc/issues/6392
@@ -40,6 +38,3 @@ GitHub repo: https://github.com/swc-project/swc
 1. https://github.com/swc-project/swc/issues/6303
 1. https://github.com/swc-project/swc/issues/6302
 1. https://github.com/swc-project/swc/issues/6301
-
-
-</details>
