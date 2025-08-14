@@ -2,11 +2,9 @@ GitHub repo: https://github.com/terser/terser
 
 ## Issues
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Confirmed (15)</summary>
+### Confirmed
 
 1. https://github.com/terser/terser/issues/1300
 1. https://github.com/terser/terser/issues/1299
@@ -23,5 +21,3 @@ GitHub repo: https://github.com/terser/terser
 1. https://github.com/terser/terser/issues/1284
 1. https://github.com/terser/terser/issues/1283
 1. https://github.com/terser/terser/issues/1281
-
-</details>
