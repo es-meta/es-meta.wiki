@@ -2,11 +2,9 @@ GitHub repo: https://github.com/oracle/graaljs
 
 ## Issues
 
-<details><summary>Open (0)</summary>
+### Open
 
-</details>
-
-<details><summary>Confirmed (11)</summary>
+### Confirmed
 
 1. https://github.com/oracle/graaljs/issues/674
 1. https://github.com/oracle/graaljs/issues/673
@@ -19,5 +17,3 @@ GitHub repo: https://github.com/oracle/graaljs
 1. https://github.com/oracle/graaljs/issues/654
 1. https://github.com/oracle/graaljs/issues/653
 1. https://github.com/oracle/graaljs/issues/647
-
-</details>
