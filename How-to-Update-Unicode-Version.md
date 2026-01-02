@@ -42,11 +42,15 @@ First, you need to update [`es-meta/unicode-gen`](https://github.com/es-meta/uni
    git tag v1.1.0
    git push --tag origin v1.1.0
    ```
+1. Login npm:
+   ```bash
+   npm login
+   ```
+   (It requires the authority. Please contact [@jhnaldo](https://github.com/jhnaldo)
 1. Release this repo:
    ```bash
    npm run release
    ```
-   (It requires the authority. Please contact [@jhnaldo](https://github.com/jhnaldo)
 
 ## Update of Resources
 
@@ -62,4 +66,8 @@ First, you need to update [`es-meta/unicode-gen`](https://github.com/es-meta/uni
    ```
    unicode-gen -u 15.1.0 -p ID_Start -o ID_Start_15.1.0.json
    unicode-gen -u 15.1.0 -p ID_Continue -o ID_Continue_15.1.0.json
+   ```
+1. Update the `$ESMETA_HOME/src/main/scala/esmeta/parser/Unicode.scala` file:
+   ```scala
+   val RECENT_VERSION = "15.1.0"
    ```
