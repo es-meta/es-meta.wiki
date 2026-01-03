@@ -135,7 +135,7 @@ $ npm run build:base /playground/es20XX
 
 The final build output will be located in:
 ```
-ESMETA_HOME/client/dist/csr
+$ESMETA_HOME/client/dist/csr
 ```
 
 #### 4. Distribute over GitHub Pages
@@ -152,17 +152,49 @@ Goto [es-meta.github.io respository](https://github.com/es-meta/es-meta.github.i
    ```bash
    esmeta fuzz -fuzz:log -fuzz:cp -fuzz:k-fs=1
    ```
+   If you want to use a prepared set of programs as the initial set, please use the following command:
+   ```bash
+   esmeta fuzz -fuzz:init=<progam-set-path> -fuzz:log -fuzz:cp -fuzz:k-fs=1
+   ```
 1. Run the following command to generate test262-test data:
    ```bash
    esmeta test262-test -test262-test:progress -test262-test:log -test262-test:concurrent=0 -test262-test:all-tests
    ```
-1. Run the following command to generate resources for [`ecma-visualizer`](https://github.com/ku-plrg/ecma-visualizer):
+1. Run the following command to generate resources for [`ecma-visualizer`](https://github.com/es-meta/ecma-visualizer):
    ```bash
    esmeta dump-visualizer
    ```
-1. Move `secIdToFuncId.json` and `secIdToFuncName.json` under `./logs/dump/visualizer` to the resource directory of [`ecma-visualizer`](https://github.com/ku-plrg/ecma-visualizer).
-1. Move `test262IdToTest262.json` under `./logs/test262` to the resource directory of [`ecma-visualizer`](https://github.com/ku-plrg/ecma-visualizer).
-1. Push the data under `./logs/dump/visualizer` to [`ecma-visualizer-resources`](https://github.com/ku-plrg/ecma-visualizer-resources).
+1. Move `secIdToFuncId.json` and `secIdToFuncName.json` under `./logs/dump/visualizer` to the resource directory of [`ecma-visualizer`](https://github.com/es-meta/ecma-visualizer).
+   ```bash
+   cp $ESMETA_HOME/logs/dump/visualizer/secIdToFunc.json public/resources
+   ```
+1. Move `test262IdToTest262.json` under `./logs/test262` to the resource directory of [`ecma-visualizer`](https://github.com/es-meta/ecma-visualizer).
+   ```bash
+   cp $ESMETA_HOME/logs/test262/test262IdToTest262.json public/resources
+   ```
+1. Update version in `package.json` file
+   ```json
+   {
+     ...
+     "version": "1.4.0",
+     ...
+   }
+   ```
+1. Update `package.json` file via the following command:
+   ```bash
+   npm install
+   ```
+1. If you update the ECMA-262 version, please update this information (e.g., 2025, 16th, and 16.0) in the `.env` file:
+   ```
+   ...
+   VITE_TEST262_MESSAGE="ECMA Visualizer currently only supports ECMA-262 2025 (16th Edition). The current page's URL doesn’t seem to be supported."
+   ...
+   VITE_ENABLED_SPEC_URL = "https://tc39.es/ecma262/2025|https://262.ecma-international.org/16.0"
+   ...
+   ```
+1. Push the data under `./logs/dump/visualizer` to [`ecma-visualizer-resources`](https://github.com/es-meta/ecma-visualizer-resources).
+   You need to create a new directory depending on the version of [`ecma-visualizer`](https://github.com/es-meta/ecma-visualizer).
+   For example, if the version of `ecma-visualizer` is `v1.3.1`, you need to create (or update) the directory [`1.3`](https://github.com/es-meta/ecma-visualizer-resources/tree/main/1.3).
 
 ### Update supporting websites
 
