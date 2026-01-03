@@ -196,6 +196,17 @@ Goto [es-meta.github.io respository](https://github.com/es-meta/es-meta.github.i
    You need to create a new directory depending on the version of [`ecma-visualizer`](https://github.com/es-meta/ecma-visualizer).
    For example, if the version of `ecma-visualizer` is `v1.3.1`, you need to create (or update) the directory [`1.3`](https://github.com/es-meta/ecma-visualizer-resources/tree/main/1.3).
 
+### Update Chrome Extension
+
+1. Log in to the `KU-PLRG` Google account.
+1. Enter the [Chrome Web Store](https://chromewebstore.google.com/).
+1. Click the vertical three dots on the top right and enter the `Developer Dashboard`.
+1. Enter the `ECMA Visualizer`.
+1. Click the `Package` tab on the left.
+1. Click the `Upload a new package` button on the top right and upload the zip file of the `ecma-visualizer/.output/chrome-mv3` directory.
+1. Click the `Store registration information` tab on the left.
+1. Click the `Submit for review` and wait until the review is finished.
+
 ### Update supporting websites
 
 1. Update the `matches` field under the `content_scripts` and `web_accessible_resources` section of `manifest.json`.
