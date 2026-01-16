@@ -4,8 +4,9 @@ GitHub repo: https://github.com/tc39/test262
 
 ### Open
 
+1. https://github.com/tc39/test262/pull/4872
 1. https://github.com/tc39/test262/pull/4871
-2. https://github.com/tc39/test262/pull/4868
+1. https://github.com/tc39/test262/pull/4868
 
 ### Merged
 
