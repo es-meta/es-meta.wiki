@@ -15,13 +15,13 @@ GitHub repo: https://github.com/tc39/test262
 1. https://github.com/tc39/test262/pull/4887
 1. https://github.com/tc39/test262/pull/4884
 1. https://github.com/tc39/test262/pull/4881
-1. https://github.com/tc39/test262/pull/4875
 1. https://github.com/tc39/test262/pull/4872
 1. https://github.com/tc39/test262/pull/4871
 1. https://github.com/tc39/test262/pull/4868
 
 ### Merged
 
+1. https://github.com/tc39/test262/pull/4875
 1. https://github.com/tc39/test262/pull/4888
 1. https://github.com/tc39/test262/pull/4876
 1. https://github.com/tc39/test262/pull/4841
