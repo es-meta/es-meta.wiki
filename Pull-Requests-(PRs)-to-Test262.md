@@ -4,17 +4,15 @@ GitHub repo: https://github.com/tc39/test262
 
 ### Open
 
+1. https://github.com/tc39/test262/pull/4913
 1. https://github.com/tc39/test262/pull/4903
-1. https://github.com/tc39/test262/pull/4902
 1. https://github.com/tc39/test262/pull/4897
 1. https://github.com/tc39/test262/pull/4896
 1. https://github.com/tc39/test262/pull/4895
-1. https://github.com/tc39/test262/pull/4893
 1. https://github.com/tc39/test262/pull/4892
 1. https://github.com/tc39/test262/pull/4891
 1. https://github.com/tc39/test262/pull/4890
 1. https://github.com/tc39/test262/pull/4889
-1. https://github.com/tc39/test262/pull/4887
 1. https://github.com/tc39/test262/pull/4884
 1. https://github.com/tc39/test262/pull/4881
 1. https://github.com/tc39/test262/pull/4871
