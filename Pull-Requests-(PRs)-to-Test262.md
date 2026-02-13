@@ -12,7 +12,6 @@ GitHub repo: https://github.com/tc39/test262
 1. https://github.com/tc39/test262/pull/4916
 1. https://github.com/tc39/test262/pull/4913
 1. https://github.com/tc39/test262/pull/4903
-1. https://github.com/tc39/test262/pull/4897
 1. https://github.com/tc39/test262/pull/4896
 1. https://github.com/tc39/test262/pull/4895
 1. https://github.com/tc39/test262/pull/4892
@@ -26,6 +25,7 @@ GitHub repo: https://github.com/tc39/test262
 ### Merged
 
 1. https://github.com/tc39/test262/pull/4902
+1. https://github.com/tc39/test262/pull/4897
 1. https://github.com/tc39/test262/pull/4893
 1. https://github.com/tc39/test262/pull/4888
 1. https://github.com/tc39/test262/pull/4887
