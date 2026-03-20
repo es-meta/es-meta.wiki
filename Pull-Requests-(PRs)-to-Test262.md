@@ -27,6 +27,7 @@ GitHub repo: https://github.com/tc39/test262
 
 ### Merged
 
+1. https://github.com/tc39/test262/pull/5002
 1. https://github.com/tc39/test262/pull/4902
 1. https://github.com/tc39/test262/pull/4897
 1. https://github.com/tc39/test262/pull/4893
