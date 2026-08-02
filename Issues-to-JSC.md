@@ -4,6 +4,9 @@ GitHub repo: https://github.com/mbbill/JSC.js
 
 ### Open
 
+1. https://bugs.webkit.org/show_bug.cgi?id=320830
+1. https://bugs.webkit.org/show_bug.cgi?id=320831
+
 ### Confirmed
 
 1. https://bugs.webkit.org/show_bug.cgi?id=247424
