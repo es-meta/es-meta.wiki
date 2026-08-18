@@ -4,6 +4,7 @@ GitHub repo: https://github.com/tc39/test262
 
 ### Open
 
+1. https://github.com/tc39/test262/pull/5109
 1. https://github.com/tc39/test262/pull/4935
 1. https://github.com/tc39/test262/pull/4934
 1. https://github.com/tc39/test262/pull/4926
