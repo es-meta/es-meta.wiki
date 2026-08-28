@@ -43,7 +43,7 @@ $ git rebase dev
 Before keep going, check one important thing: **If ESMeta has upgraded its Unicode version since the last standalone build**, you’ll need to manually sync the version in the `scalajs` branch. In particular, make sure that the `RECENT_VERSION` in `Unicode.scala` matches the version used in `build.sbt`:
 
 ```scala
-// Unicode.scala
+// parser/Unicode.scala
 object Unicode {
   val RECENT_VERSION = "15.1.0"
   // ...
