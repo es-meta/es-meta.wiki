@@ -1,12 +1,21 @@
 > [!WARNING]
 > Please check whether the `test262-test` passed all tests before release.
 
+> [!TIP]
+> Steps 1-7 can be done by hand, or run interactively with
+> [`scripts/release`](https://github.com/es-meta/esmeta/blob/main/scripts/release):
+> ```bash
+> scripts/release 0.9.0
+> ```
+> It explains each step and waits for your confirmation (`Y`/`n`/`q`). If a step
+> fails, it stops **without rolling anything back**, and prints what has been done
+> and what is left to do. Steps 8-11 and the CI updates below are always manual.
+
 1. Rebase the `dev` branch into the `main` branch.
 1. Check that all the CI tests are passed through GitHub Actions.
 1. Merge the `main` branch with the `dev` branch.
 1. Update the [`.mailmap`](https://github.com/es-meta/esmeta/blob/main/.mailmap) file for new contributors.
 1. Update the following files with the new version `vX.X.X` in the `main` branch.
-   * [`./README.md`](https://github.com/es-meta/esmeta/blob/main/README.md)
    * [`./build.sbt`](https://github.com/es-meta/esmeta/blob/main/build.sbt)
    * [`./src/main/scala/esmeta/package.scala`](https://github.com/es-meta/esmeta/blob/main/src/main/scala/esmeta/package.scala)
 1. Add version tag `vX.X.X`:
