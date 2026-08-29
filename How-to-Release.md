@@ -36,7 +36,7 @@
 1. Enter the cloned repository of [`ecma262`](https://github.com/tc39/ecma262) and fork it.
 1. Pull and check out to the `main` branch of the forked repository.
 1. Create a new branch.
-1. Update the ESMeta version in [`.github/workflows/esmeta-typecheck.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-typecheck.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
+1. Update the ESMeta version in [`.github/workflows/esmeta-installer/action.yml`](https://github.com/tc39/ecma262/blob/main/.github/workflows/esmeta-installer/action.yml) file (e.g., [#3219](https://github.com/tc39/ecma262/pull/3219)).
 1. Run the following command to update the [`esmeta-ignore.json`](https://github.com/tc39/ecma262/blob/main/esmeta-ignore.json) file:
    ```bash
    esmeta tycheck -tycheck:log -tycheck:ignore=esmeta-ignore.json -tycheck:update-ignore
