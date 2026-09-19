@@ -4,10 +4,9 @@ GitHub repo: https://github.com/oracle/graaljs
 
 ### Open
 
-1. https://github.com/oracle/graaljs/issues/1104
-
 ### Confirmed
 
+1. https://github.com/oracle/graaljs/issues/1104
 1. https://github.com/oracle/graaljs/issues/1095
 1. https://github.com/oracle/graaljs/issues/674
 1. https://github.com/oracle/graaljs/issues/673
