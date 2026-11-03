@@ -2,27 +2,27 @@
 > Please check whether the `test262-test` passed all tests before release.
 
 > [!TIP]
-> Steps 1-7 can be done by hand, or run interactively with
+> Steps 1-6 can be done by hand, or run interactively with
 > [`scripts/release`](https://github.com/es-meta/esmeta/blob/main/scripts/release):
 > ```bash
 > scripts/release X.X.X  # the new version, without the leading `v`
 > ```
 > It explains each step and waits for your confirmation (`Y`/`n`/`q`). If a step
 > fails, it stops **without rolling anything back**, and prints what has been done
-> and what is left to do. Steps 8-11 and the CI updates below are always manual.
+> and what is left to do. Steps 7-10 and the CI updates below are always manual.
 
-1. Rebase the `dev` branch into the `main` branch.
+1. Check out and pull the `main` branch (all development happens on `main`).
 1. Check that all the CI tests are passed through GitHub Actions.
-1. Merge the `main` branch with the `dev` branch.
 1. Update the [`.mailmap`](https://github.com/es-meta/esmeta/blob/main/.mailmap) file for new contributors.
-1. Update the following files with the new version `vX.X.X` in the `main` branch.
+1. Update the following files with the new version `vX.X.X` in the `main` branch, run `sbt release` and `sbt test`, and commit them as `Update version`.
    * [`./build.sbt`](https://github.com/es-meta/esmeta/blob/main/build.sbt)
    * [`./src/main/scala/esmeta/package.scala`](https://github.com/es-meta/esmeta/blob/main/src/main/scala/esmeta/package.scala)
-1. Add version tag `vX.X.X`:
+1. Push `main` and add version tag `vX.X.X`:
    ```bash
    ESMETA_VERSION="vX.X.X"
+   git push origin main
    git tag $ESMETA_VERSION
-   git push --tag origin $ESMETA_VERSION
+   git push origin $ESMETA_VERSION
    ```
 1. Update `gh-pages` (ScalaDoc):
    ```bash
