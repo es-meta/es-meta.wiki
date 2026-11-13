@@ -21,7 +21,7 @@
 
 | Target | Open | Confirmed | Fixed |
 |:-|-:|-:|-:|
-| [Babel](./Issues-to-Babel) | 5 | 0 | 25 |
+| [Babel](./Issues-to-Babel) | 0 | 5 | 25 |
 | [SWC](./Issues-to-SWC) | 0 | 10 | 21 |
 | [Terser](./Issues-to-Terser) | 0 | 9 | 6 |
 

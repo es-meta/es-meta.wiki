@@ -4,13 +4,13 @@ GitHub repo: https://github.com/babel/babel
 
 ### Open
 
+### Confirmed
+
 1. [#15186](https://github.com/babel/babel/issues/15186) Wrong TDZ logic (switch-case and class in function)
 1. [#15155](https://github.com/babel/babel/issues/15155) Non-contructable functions become constructable
 1. [#15139](https://github.com/babel/babel/issues/15139) Assigning `new.target` as a default parameter with same name throws `TypeError`
 1. [#15000](https://github.com/babel/babel/issues/15000) Re-assignment to class during static field initialization
 1. [#14999](https://github.com/babel/babel/issues/14999) Wrong evaluation order when using spread in function argument
-
-### Confirmed
 
 ### Fixed
 
