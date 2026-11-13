@@ -5,9 +5,12 @@ Mirror: https://github.com/v8/v8
 
 ### Open
 
+1. [#13469](https://bugs.chromium.org/p/v8/issues/detail?id=13469) `Symbol.toPrimitive` in property access
+
 ### Confirmed
 
-1. https://issues.chromium.org/issues/541491578
-1. https://bugs.chromium.org/p/v8/issues/detail?id=13452
-1. https://bugs.chromium.org/p/v8/issues/detail?id=13459
-1. https://bugs.chromium.org/p/v8/issues/detail?id=13469
+### Fixed
+
+1. [#541491578](https://issues.chromium.org/issues/541491578) Object.isFrozen incorrectly returns true for an empty sealed Array
+1. [#13459](https://bugs.chromium.org/p/v8/issues/detail?id=13459) Wrong variable reference under a specific circumstance
+1. [#13452](https://bugs.chromium.org/p/v8/issues/detail?id=13452) Order between delete super (ReferenceError) and TypeError during static field initialization
