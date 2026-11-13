@@ -12,7 +12,7 @@
 > and what is left to do. With the [GitHub CLI](https://cli.github.com/) (`gh`)
 > logged in, step 5 also opens the pull request, waits for its checks, and
 > squash-merges it, asking before each; without it, you do these on GitHub.
-> Steps 6-9 and the CI updates below are always manual.
+> Steps 6-8 and the CI updates below are always manual.
 
 > [!NOTE]
 > `main` accepts changes only through pull requests, so the release commits are
@@ -50,7 +50,6 @@
    >      1	Jungwoong Kim (jungwngkim)
    >      1	Minseok Choe (stonechoe)
    > ```
-1. Copy and paste the content in the [`README.md`](https://github.com/es-meta/esmeta/blob/main/README.md) file into the [`index.md`](https://github.com/es-meta/es-meta.github.io/blob/main/index.md) file in the [`es-meta/es-meta.github.io`](https://github.com/es-meta/es-meta.github.io) repository to update the [website](https://es-meta.github.io/).
 
 ## Update CI in [`ecma262`](https://github.com/tc39/ecma262)
 
