@@ -10,7 +10,7 @@ GitHub repo: https://github.com/mbbill/JSC.js
 1. [#324664](https://bugs.webkit.org/show_bug.cgi?id=324664) ArrayBuffer throws TypeError from GetFunctionRealm instead of propagating the Proxy get trap's exception
 1. [#320831](https://bugs.webkit.org/show_bug.cgi?id=320831) Promise.withResolvers returns properties in the wrong order
 1. [#247429](https://bugs.webkit.org/show_bug.cgi?id=247429) Order of properties for class as static field
-1. [#247427](https://bugs.webkit.org/show_bug.cgi?id=247427) Setting [[Prototype]] of global object in JSC shell should not throw `TypeError`
+1. [#247427](https://bugs.webkit.org/show_bug.cgi?id=247427) Setting `[[Prototype]]` of global object in JSC shell should not throw `TypeError`
 
 ### Fixed
 

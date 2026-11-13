@@ -11,13 +11,13 @@ GitHub repo: https://github.com/tc39/ecma262
 
 ### Merged
 
-1. [#4079](https://github.com/tc39/ecma262/pull/4079) Editorial: Initialize [[LoadedModules]] in InitializeHostDefinedRealm
+1. [#4079](https://github.com/tc39/ecma262/pull/4079) Editorial: Initialize `[[LoadedModules]]` in InitializeHostDefinedRealm
 1. [#3733](https://github.com/tc39/ecma262/pull/3733) Editorial: Unify 'else' and 'otherwise'
 1. [#3726](https://github.com/tc39/ecma262/pull/3726) Editorial: Reduce redundant expressions in spec
-1. [#3718](https://github.com/tc39/ecma262/pull/3718) Editorial: Fix article typo in [[Enumerable]]
+1. [#3718](https://github.com/tc39/ecma262/pull/3718) Editorial: Fix article typo in `[[Enumerable]]`
 1. [#3664](https://github.com/tc39/ecma262/pull/3664) Editorial: Fix type mismatch for class without constructor
 1. [#3660](https://github.com/tc39/ecma262/pull/3660) Editorial: handle len < seachLen in String.prototype.lastIndexOf
-1. [#3383](https://github.com/tc39/ecma262/pull/3383) Editorial: Initialize [[GeneratorState]] and [[AsyncGeneratorState]]
+1. [#3383](https://github.com/tc39/ecma262/pull/3383) Editorial: Initialize `[[GeneratorState]]` and `[[AsyncGeneratorState]]`
 1. [#3380](https://github.com/tc39/ecma262/pull/3380) Editorial: Widen parameter type of CreateDynamicFunction
 1. [#3379](https://github.com/tc39/ecma262/pull/3379) Editorial: Add assertion that generatorKind is not non-generator
 1. [#3378](https://github.com/tc39/ecma262/pull/3378) Editorial: Narrow `integer` into `non-negative integer` in return type of ExpectedArgumentCount
@@ -44,7 +44,7 @@ GitHub repo: https://github.com/tc39/ecma262
 1. [#2700](https://github.com/tc39/ecma262/pull/2700) Editorial: Handled -0 case in 'Number::multiply'
 1. [#2627](https://github.com/tc39/ecma262/pull/2627) Markup: add missing `example` attributes to example algorithms
 1. [#2619](https://github.com/tc39/ecma262/pull/2619) Markup: add `sdo` types to `emu-clause` in missing parts
-1. [#2459](https://github.com/tc39/ecma262/pull/2459) Editorial: Set [[Construct]] for default constructor in ClassDefiniti…
+1. [#2459](https://github.com/tc39/ecma262/pull/2459) Editorial: Set `[[Construct]]` for default constructor in ClassDefiniti…
 1. [#2456](https://github.com/tc39/ecma262/pull/2456) Editorial: Fix wrong assertion in IsLessThan
 1. [#2365](https://github.com/tc39/ecma262/pull/2365) Editorial: Correct usage of 'Let'/'Set' in various algorithms
 1. [#2363](https://github.com/tc39/ecma262/pull/2363) Editorial: Consistent notation of newly created error object
