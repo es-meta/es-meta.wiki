@@ -9,18 +9,34 @@
 > ```
 > It explains each step and waits for your confirmation (`Y`/`n`/`q`). If a step
 > fails, it stops **without rolling anything back**, and prints what has been done
-> and what is left to do. Steps 7-10 and the CI updates below are always manual.
+> and what is left to do. With the [GitHub CLI](https://cli.github.com/) (`gh`)
+> logged in, step 5 also opens the pull request, waits for its checks, and
+> squash-merges it, asking before each; without it, you do these on GitHub.
+> Steps 7-10 and the CI updates below are always manual.
 
-1. Check out and pull the `main` branch (all development happens on `main`).
-1. Check that all the CI tests are passed through GitHub Actions.
-1. Update the [`.mailmap`](https://github.com/es-meta/esmeta/blob/main/.mailmap) file for new contributors.
-1. Update the following files with the new version `vX.X.X` in the `main` branch, run `sbt release` and `sbt test`, and commit them as `Update version`.
-   * [`./build.sbt`](https://github.com/es-meta/esmeta/blob/main/build.sbt)
-   * [`./src/main/scala/esmeta/package.scala`](https://github.com/es-meta/esmeta/blob/main/src/main/scala/esmeta/package.scala)
-1. Push `main` and add version tag `vX.X.X`:
+> [!NOTE]
+> `main` accepts changes only through pull requests, so the release commits are
+> made on the branch `release/vX.X.X` and merged by a pull request.
+
+1. Check out and pull the `main` branch (all development happens on `main`), and create the release branch:
    ```bash
    ESMETA_VERSION="vX.X.X"
-   git push origin main
+   git switch main && git pull --ff-only origin main
+   git switch -c release/$ESMETA_VERSION
+   ```
+1. Check that all the CI tests are passed through GitHub Actions.
+1. Update the [`.mailmap`](https://github.com/es-meta/esmeta/blob/main/.mailmap) file for new contributors, and commit it on the release branch.
+1. Update the following files with the new version `vX.X.X`, run `sbt release` and `sbt test`, and commit them on the release branch.
+   * [`./build.sbt`](https://github.com/es-meta/esmeta/blob/main/build.sbt)
+   * [`./src/main/scala/esmeta/package.scala`](https://github.com/es-meta/esmeta/blob/main/src/main/scala/esmeta/package.scala)
+   * [`./README.md`](https://github.com/es-meta/esmeta/blob/main/README.md) (the version in the welcome message and the `git checkout vX.X.X` example)
+1. Merge the release branch by a pull request, and add the version tag `vX.X.X` to the merged commit:
+   ```bash
+   git push -u origin release/$ESMETA_VERSION
+   # open a pull request titled "Update version to vX.X.X",
+   # and squash-merge it once its checks pass
+   git switch main && git pull --ff-only origin main
+   git diff --quiet release/$ESMETA_VERSION main  # must be identical
    git tag $ESMETA_VERSION
    git push origin $ESMETA_VERSION
    ```
