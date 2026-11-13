@@ -6,7 +6,7 @@
 
 | Target | Open | Merged | Superseded |
 |:-|-:|-:|-:|
-| [ECMA-262](./Pull-Requests-(PRs)-to-ECMA%E2%80%90262) | 4 | 48 | 2 |
+| [ECMA-262](./Pull-Requests-(PRs)-to-ECMA%E2%80%90262) | 5 | 48 | 2 |
 
 ### Engines
 
