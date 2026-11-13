@@ -1,3 +1,5 @@
+<!-- When you add, remove, or move an item on this page, also update its counts in Home.md. -->
+
 Official git: https://chromium.googlesource.com/v8/v8.git
 Mirror: https://github.com/v8/v8
 

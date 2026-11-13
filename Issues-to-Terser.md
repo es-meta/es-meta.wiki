@@ -1,3 +1,5 @@
+<!-- When you add, remove, or move an item on this page, also update its counts in Home.md. -->
+
 GitHub repo: https://github.com/terser/terser
 
 ## Issues

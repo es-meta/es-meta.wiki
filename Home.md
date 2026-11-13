@@ -2,6 +2,8 @@
 
 ## Bugs Found by ESMeta
 
+<!-- Each count below is the number of items under that section (### Open, ### Merged, ...) of the linked page. Update it whenever that page changes. -->
+
 ### Specification
 
 | Target | Open | Merged | Superseded |
