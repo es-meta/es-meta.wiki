@@ -6,6 +6,7 @@ GitHub repo: https://github.com/tc39/ecma262
 
 1. [#4074](https://github.com/tc39/ecma262/pull/4074) Normative: Fix async built-in functions resolving to undefined
 1. [#4072](https://github.com/tc39/ecma262/pull/4072) Normative: Fix the sign of zero results in Number::multiply
+1. [#3767](https://github.com/tc39/ecma262/pull/3767) Editorial: Unify 'replace' step into single format
 1. [#2380](https://github.com/tc39/ecma262/pull/2380) Editorial: More info in 'PromiseCapability Record' table
 1. [#2372](https://github.com/tc39/ecma262/pull/2372) Editorial: Minor fix in evaluation of 'YieldExpression' and Arguments Exotic Object
 
