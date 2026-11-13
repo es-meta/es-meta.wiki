@@ -3,13 +3,10 @@ GitHub repo: https://github.com/tc39/ecma262
 ## Pull Requests
 
 ### Open
+
 1. https://github.com/tc39/ecma262/pull/4074
-1. https://github.com/tc39/ecma262/pull/2815
 1. https://github.com/tc39/ecma262/pull/2380
-1. https://github.com/tc39/ecma262/pull/2379
 1. https://github.com/tc39/ecma262/pull/2372
-1. https://github.com/tc39/ecma262/pull/1967
-</details>
 
 ### Merged
 
@@ -62,3 +59,9 @@ GitHub repo: https://github.com/tc39/ecma262
 1. https://github.com/tc39/ecma262/pull/1954
 1. https://github.com/tc39/ecma262/pull/1915
 1. https://github.com/tc39/ecma262/pull/1660
+
+### Closed
+
+1. https://github.com/tc39/ecma262/pull/2815
+1. https://github.com/tc39/ecma262/pull/2379
+1. https://github.com/tc39/ecma262/pull/1967
