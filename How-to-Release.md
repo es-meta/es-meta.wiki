@@ -2,7 +2,7 @@
 > Please check whether the `test262-test` passed all tests before release.
 
 > [!TIP]
-> Steps 1-6 can be done by hand, or run interactively with
+> Steps 1-5 can be done by hand, or run interactively with
 > [`scripts/release`](https://github.com/es-meta/esmeta/blob/main/scripts/release):
 > ```bash
 > scripts/release X.X.X  # the new version, without the leading `v`
@@ -12,7 +12,7 @@
 > and what is left to do. With the [GitHub CLI](https://cli.github.com/) (`gh`)
 > logged in, step 5 also opens the pull request, waits for its checks, and
 > squash-merges it, asking before each; without it, you do these on GitHub.
-> Steps 7-10 and the CI updates below are always manual.
+> Steps 6-9 and the CI updates below are always manual.
 
 > [!NOTE]
 > `main` accepts changes only through pull requests, so the release commits are
@@ -39,10 +39,6 @@
    git diff --quiet release/$ESMETA_VERSION main  # must be identical
    git tag $ESMETA_VERSION
    git push origin $ESMETA_VERSION
-   ```
-1. Update `gh-pages` (ScalaDoc):
-   ```bash
-   sbt ghpagesPushSite
    ```
 1. Create a new release by choosing a new tag, `vX.X.X`.
 1. Click the `Generate release notes` to load the automated generated draft of the explanation.
